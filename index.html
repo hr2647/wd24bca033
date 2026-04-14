@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Inkspire — Where Stories Come Alive. Discover curated book reviews, find your next read, and join a community of passionate readers.">
+  <title>Inkspire — Where Stories Come Alive</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============================================
+       Navbar
+       ============================================ -->
+  <nav class="navbar navbar-expand-lg fixed-top" id="mainNavbar">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Ink<span>spire</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="books.html">Books</a></li>
+          <li class="nav-item"><a class="nav-link" href="review.html">Reviews</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============================================
+       Hero Section
+       ============================================ -->
+  <section class="hero-section" id="hero">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6 fade-in">
+          <div class="hero-content">
+            <p class="text-warm-brown mb-2" style="font-weight: 500; letter-spacing: 2px; font-size: 0.85rem;">
+              <i class="fa-solid fa-book-open me-1"></i> A READER'S SANCTUARY
+            </p>
+            <h1>Discover Your<br>Next <span class="highlight">Great Read</span></h1>
+            <p class="hero-tagline">
+              Explore handpicked book reviews, curated collections, and heartfelt 
+              recommendations from fellow book lovers. Your literary journey starts here.
+            </p>
+            <div class="d-flex gap-3 flex-wrap">
+              <a href="books.html" class="btn btn-primary-custom">
+                <i class="fa-solid fa-compass me-1"></i> Explore Books
+              </a>
+              <a href="about.html" class="btn btn-outline-custom">
+                Learn More <i class="fa-solid fa-arrow-right ms-1"></i>
+              </a>
+            </div>
+            <!-- Stats -->
+            <div class="d-flex gap-4 mt-4 pt-2">
+              <div>
+                <h4 class="mb-0" style="color: var(--accent-gold);">500+</h4>
+                <small class="text-muted">Book Reviews</small>
+              </div>
+              <div>
+                <h4 class="mb-0" style="color: var(--accent-gold);">50+</h4>
+                <small class="text-muted">Genres</small>
+              </div>
+              <div>
+                <h4 class="mb-0" style="color: var(--accent-gold);">10K+</h4>
+                <small class="text-muted">Happy Readers</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 fade-in-right delay-2">
+          <div class="hero-image text-center">
+            <img src="images/hero-banner.png" alt="Cozy reading space with books and warm lighting" class="img-fluid" style="max-height: 480px;">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       Book Carousel - Popular Books
+       ============================================ -->
+  <section class="section-padding bg-cream" id="popularBooks">
+    <div class="container">
+      <p class="text-center text-warm-brown mb-1" style="font-weight: 500; letter-spacing: 2px; font-size: 0.8rem;">
+        <i class="fa-solid fa-fire me-1"></i> TRENDING NOW
+      </p>
+      <h2 class="section-title fade-in">Popular Books</h2>
+      <div class="section-divider"></div>
+      <p class="section-subtitle fade-in">The most loved books by our community of readers this season</p>
+
+      <div class="book-carousel fade-in" id="bookCarousel">
+        <div id="popularCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000">
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#popularCarousel" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#popularCarousel" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#popularCarousel" data-bs-slide-to="2"></button>
+          </div>
+          <div class="carousel-inner">
+            <!-- Slide 1 -->
+            <div class="carousel-item active">
+              <div class="row align-items-center justify-content-center">
+                <div class="col-md-4 text-center">
+                  <img src="images/midnight-library.png" class="carousel-book-img" alt="The Midnight Library">
+                </div>
+                <div class="col-md-6">
+                  <div class="carousel-caption-custom">
+                    <h3>The Midnight Library</h3>
+                    <p class="author-name"><i class="fa-solid fa-feather-pointed me-1"></i>Matt Haig</p>
+                    <p>Between life and death there is a library, and within that library, the shelves go on forever. Every book provides a chance to try another life you could have lived. A beautifully crafted exploration of regret and possibility.</p>
+                    <div class="star-rating star-rating-display mb-3">
+                      <i class="fa-solid fa-star star filled"></i>
+                      <i class="fa-solid fa-star star filled"></i>
+                      <i class="fa-solid fa-star star filled"></i>
+                      <i class="fa-solid fa-star star filled"></i>
+                      <i class="fa-solid fa-star star half-filled"></i>
+                    </div>
+                    <a href="review.html?id=1" class="btn btn-primary-custom btn-sm">Read Review</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+              <div class="row align-items-center justify-content-center">
+                <div class="col-md-4 text-center">
+                  <img src="images/atomic-habits.png" class="carousel-book-img" alt="Atomic Habits">
+                </div>
+                <div class="col-md-6">
+                  <div class="carousel-caption-custom">
+                    <h3>Atomic Habits</h3>
+                    <p class="author-name"><i class="fa-solid fa-feather-pointed me-1"></i>James Clear</p>
+                    <p>An easy and proven way to build good habits and break bad ones. This groundbreaking book reveals practical strategies that will teach you exactly how to form good habits, break bad ones, and master the tiny behaviors that lead to remarkable results.</p>
+                    <div class="star-rating star-rating-display mb-3">
+                      <i class="fa-solid fa-star star filled"></i>
+                      <i class="fa-solid fa-star star filled"></i>
+                      <i class="fa-solid fa-star star filled"></i>
+                      <i class="fa-solid fa-star star filled"></i>
+                      <i class="fa-solid fa-star star filled"></i>
+                    </div>
+                    <a href="review.html?id=3" class="btn btn-primary-custom btn-sm">Read Review</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Slide 3 -->
+            <div class="carousel-item">
+              <div class="row align-items-center justify-content-center">
+                <div class="col-md-4 text-center">
+                  <img src="images/the-alchemist.png" class="carousel-book-img" alt="The Alchemist">
+                </div>
+                <div class="col-md-6">
+                  <div class="carousel-caption-custom">
+                    <h3>The Alchemist</h3>
+                    <p class="author-name"><i class="fa-solid fa-feather-pointed me-1"></i>Paulo Coelho</p>
+                    <p>A magical fable about following your dreams, listening to your heart, and reading the omens strewn along life's path. This timeless tale has inspired millions of readers to pursue their personal legends.</p>
+                    <div class="star-rating star-rating-display mb-3">
+                      <i class="fa-solid fa-star star filled"></i>
+                      <i class="fa-solid fa-star star filled"></i>
+                      <i class="fa-solid fa-star star filled"></i>
+                      <i class="fa-solid fa-star star filled"></i>
+                      <i class="fa-solid fa-star star half-filled"></i>
+                    </div>
+                    <a href="review.html?id=5" class="btn btn-primary-custom btn-sm">Read Review</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Controls -->
+          <button class="carousel-control-prev" type="button" data-bs-target="#popularCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#popularCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       Featured Books Section
+       ============================================ -->
+  <section class="section-padding bg-cream-dark" id="featured">
+    <div class="container">
+      <p class="text-center text-warm-brown mb-1" style="font-weight: 500; letter-spacing: 2px; font-size: 0.8rem;">
+        <i class="fa-solid fa-award me-1"></i> EDITOR'S PICKS
+      </p>
+      <h2 class="section-title fade-in">Featured Books</h2>
+      <div class="section-divider"></div>
+      <p class="section-subtitle fade-in">Handpicked selections our editors can't stop talking about</p>
+
+      <div class="row" id="featuredBooks">
+        <!-- Populated by JavaScript -->
+      </div>
+
+      <div class="text-center mt-3 fade-in">
+        <a href="books.html" class="btn btn-primary-custom">
+          View All Books <i class="fa-solid fa-arrow-right ms-1"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       Why Inkspire Section
+       ============================================ -->
+  <section class="section-padding bg-cream" id="whyInkspire">
+    <div class="container">
+      <h2 class="section-title fade-in">Why Readers Love <span class="text-gold">Inkspire</span></h2>
+      <div class="section-divider"></div>
+      <p class="section-subtitle fade-in">We're more than book reviews — we're a community of story lovers</p>
+
+      <div class="row g-4">
+        <div class="col-md-4 fade-in delay-1">
+          <div class="about-values">
+            <div class="icon-circle">
+              <i class="fa-solid fa-heart"></i>
+            </div>
+            <h5 style="font-family: var(--font-heading); color: var(--dark-brown);">Honest Reviews</h5>
+            <p style="font-size: 0.9rem;">Every review is written with genuine passion and thoughtful analysis, not promotional fluff.</p>
+          </div>
+        </div>
+        <div class="col-md-4 fade-in delay-2">
+          <div class="about-values">
+            <div class="icon-circle">
+              <i class="fa-solid fa-wand-magic-sparkles"></i>
+            </div>
+            <h5 style="font-family: var(--font-heading); color: var(--dark-brown);">Curated Collections</h5>
+            <p style="font-size: 0.9rem;">Carefully selected books across genres, so you always find your next great read.</p>
+          </div>
+        </div>
+        <div class="col-md-4 fade-in delay-3">
+          <div class="about-values">
+            <div class="icon-circle">
+              <i class="fa-solid fa-users"></i>
+            </div>
+            <h5 style="font-family: var(--font-heading); color: var(--dark-brown);">Reader Community</h5>
+            <p style="font-size: 0.9rem;">Connect with fellow book lovers and discover stories through shared experiences.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       Newsletter Section
+       ============================================ -->
+  <section class="section-padding bg-warm" id="newsletter">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-7 text-center fade-in">
+          <i class="fa-solid fa-envelope-open-text fa-2x text-gold mb-3"></i>
+          <h2 class="section-title">Stay in the Loop</h2>
+          <div class="section-divider"></div>
+          <p class="section-subtitle">Get weekly book recommendations, new reviews, and reading inspiration delivered to your inbox.</p>
+          <div class="d-flex gap-2 justify-content-center flex-wrap">
+            <input type="email" class="search-input" placeholder="Enter your email" style="min-width: 280px; padding-left: 1.2rem;">
+            <button class="btn btn-primary-custom" onclick="showToast('Thank you for subscribing! 📚')">Subscribe</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       Footer
+       ============================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <p class="footer-brand">Ink<span>spire</span></p>
+          <p style="margin-top: 1rem; max-width: 300px;">
+            A cozy corner of the internet for book lovers. Discover, review, and share stories that move you.
+          </p>
+          <div class="footer-social mt-3">
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+            <a href="#"><i class="fa-brands fa-goodreads-g"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-6">
+          <h5>Quick Links</h5>
+          <a href="index.html">Home</a>
+          <a href="books.html">Books</a>
+          <a href="review.html">Reviews</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h5>Genres</h5>
+          <a href="books.html">Fiction</a>
+          <a href="books.html">Romance</a>
+          <a href="books.html">Self-help</a>
+          <a href="books.html">Mystery</a>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h5>Get in Touch</h5>
+          <p><i class="fa-solid fa-envelope me-2 text-gold"></i>hello@inkspire.com</p>
+          <p><i class="fa-solid fa-location-dot me-2 text-gold"></i>Literary Lane, Bookville</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Inkspire. Made with <i class="fa-solid fa-heart text-gold"></i> for book lovers.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="backToTop" title="Back to top">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <!-- Bootstrap 5 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JS -->
+  <script src="js/script.js"></script>
+</body>
+</html>
